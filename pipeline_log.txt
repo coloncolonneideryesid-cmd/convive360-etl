@@ -157740,3 +157740,58 @@ Pipeline ejecutado: 2025-11-22 23:30:39
 2026-12-10 23:53:58,010 - INFO - 📁 Dimensiones  : 8
 2026-12-10 23:53:58,010 - INFO - 📋 Columnas fact: 52
 2026-12-10 23:53:58,010 - INFO - ============================================================
+2026-12-11 14:28:42,568 - INFO - ============================================================
+2026-12-11 14:28:42,568 - INFO - 🚀 INICIANDO PIPELINE ETL CONVIVE360 v4.1
+2026-12-11 14:28:42,568 - INFO - ============================================================
+2026-12-11 14:28:42,569 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-12-11 14:28:42,571 - INFO - ✅ Autenticación exitosa
+2026-12-11 14:28:42,571 - INFO - 📥 Extrayendo: Respuestas de formulario 1
+2026-12-11 14:28:44,162 - INFO - ✅ 1897 registros de Respuestas de formulario 1
+2026-12-11 14:28:44,163 - INFO - 📥 Extrayendo: Respuestas de formulario 2
+2026-12-11 14:28:44,314 - INFO - ✅ 646 registros de Respuestas de formulario 2
+2026-12-11 14:28:44,314 - INFO -   F1: 1897 | F2: 646 | Esperado: 2543
+2026-12-11 14:28:44,314 - INFO - 🔀 Normalizando columnas por hoja
+2026-12-11 14:28:44,316 - INFO - 🧹 Limpiando: Formulario_1 (1897 registros)
+2026-12-11 14:28:44,328 - INFO -   ✓ Formulario_1: 1897 registros limpios
+2026-12-11 14:28:44,328 - INFO - 🧹 Limpiando: Formulario_2 (646 registros)
+2026-12-11 14:28:44,332 - INFO -   ✓ Formulario_2: 646 registros limpios
+2026-12-11 14:28:44,332 - INFO - 🔗 Combinando hojas
+2026-12-11 14:28:44,334 - INFO -   ✓ Tras concat: 2543 registros
+2026-12-11 14:28:44,337 - INFO -   ✓ Columnas cruzadas rellenadas con valores por defecto
+2026-12-11 14:28:44,339 - INFO -   ✓ Sin duplicados reales — todos los registros conservados
+2026-12-11 14:28:44,339 - INFO -   ✓ Registros finales: 2543
+2026-12-11 14:28:44,388 - INFO -   ✓ Columnas enriquecidas generadas
+2026-12-11 14:28:44,388 - INFO - 🔑 Generando ID_Actividad
+2026-12-11 14:28:44,458 - INFO -   ✓ 2543 IDs únicos generados
+2026-12-11 14:28:44,459 - INFO - 🔨 Creando dimensiones
+2026-12-11 14:28:44,460 - INFO -   ✓ dim_upz: 6 valores únicos
+2026-12-11 14:28:44,463 - INFO -   ✓ dim_zonas: 8 valores únicos
+2026-12-11 14:28:44,464 - INFO -   ✓ dim_estrategias: 9 valores únicos
+2026-12-11 14:28:44,465 - INFO -   ✓ dim_enfoques: 5 valores únicos
+2026-12-11 14:28:44,467 - INFO -   ✓ dim_estados: 1 valores únicos
+2026-12-11 14:28:44,468 - INFO -   ✓ dim_areas: 7 valores únicos
+2026-12-11 14:28:44,470 - INFO -   ✓ dim_barrios: 34 valores únicos
+2026-12-11 14:28:44,474 - INFO -   ✓ Dim_Lineas_Estrategicas: 4940 registros
+2026-12-11 14:28:44,475 - INFO - ✅ 8 dimensiones creadas
+2026-12-11 14:28:44,475 - INFO - 📊 Creando tabla de hechos
+2026-12-11 14:28:44,483 - INFO - ✅ Tabla de hechos: 2543 registros, 52 columnas
+2026-12-11 14:28:44,483 - INFO - 💾 Guardando archivos
+2026-12-11 14:28:44,512 - INFO -   ✓ fact_actividades.csv  (2543 registros)
+2026-12-11 14:28:44,540 - INFO -   ✓ fact_actividades_enriquecido.csv  (2543 registros)
+2026-12-11 14:28:44,568 - INFO -   ✓ dimensiones/fact_actividades_enriquecido.csv  (2543 registros)
+2026-12-11 14:28:44,569 - INFO -   ✓ dimensiones/dim_upz.csv  (6 registros)
+2026-12-11 14:28:44,569 - INFO -   ✓ dimensiones/dim_zonas.csv  (8 registros)
+2026-12-11 14:28:44,570 - INFO -   ✓ dimensiones/dim_estrategias.csv  (9 registros)
+2026-12-11 14:28:44,570 - INFO -   ✓ dimensiones/dim_enfoques.csv  (5 registros)
+2026-12-11 14:28:44,571 - INFO -   ✓ dimensiones/dim_estados.csv  (1 registros)
+2026-12-11 14:28:44,571 - INFO -   ✓ dimensiones/dim_areas.csv  (7 registros)
+2026-12-11 14:28:44,571 - INFO -   ✓ dimensiones/dim_barrios.csv  (34 registros)
+2026-12-11 14:28:44,578 - INFO -   ✓ dimensiones/Dim_Lineas_Estrategicas.csv  (4940 registros)
+2026-12-11 14:28:44,578 - INFO - ✅ Todos los archivos guardados
+2026-12-11 14:28:44,578 - INFO - ============================================================
+2026-12-11 14:28:44,578 - INFO - 🎉 PIPELINE COMPLETADO EXITOSAMENTE
+2026-12-11 14:28:44,578 - INFO - ⏱️  Duración     : 2.01 s
+2026-12-11 14:28:44,578 - INFO - 📊 Registros    : 2543
+2026-12-11 14:28:44,578 - INFO - 📁 Dimensiones  : 8
+2026-12-11 14:28:44,578 - INFO - 📋 Columnas fact: 52
+2026-12-11 14:28:44,578 - INFO - ============================================================
